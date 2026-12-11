@@ -1,14 +1,15 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/prefix-dev/recipe-format/main/schema.json
 context:
   name: pipdeptree
-  version: "3.1.1"
+  version: "4.2.19"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pipdeptree-${{ version }}.tar.gz
-  sha256: a986376399e52c9ec7515ef69df7a2dbda0bae0be1cec90dcae23a4ba6262c89
+  url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/pipdeptree-${{ version }}.tar.gz
+  sha256: fe4b215cc188dfb67730ed6d07400153ce28449989fdd58beb29cbb29cfddc32
 
 build:
   noarch: python
